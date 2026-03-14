@@ -1,0 +1,21 @@
+for(let i=0;i<=9;i++){
+    for(let j=0;j<=9;j++){
+        for(let k=0;k<=9;k++){
+            if(i===0){
+                if(j===0){
+
+                }
+                else{
+                    if(Number(`${k}${j}`)===Number(`${j}${k}`)+9){
+                        document.write(`${j}${k}<br>`)
+                    }
+                }
+            }
+            else{
+                if(Number(`${k}${j}${i}`)===Number(`${i}${j}${k}`)+9){
+                        document.write(`${i}${j}${k}<br>`)
+                    }
+            }
+        }
+    }
+}
